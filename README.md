@@ -1,0 +1,242 @@
+<div align="center">
+
+<img src="readme/logo.png" width="112" alt="TsekMo logo">
+
+# TsekMo
+
+**Bubble-sheet checker para sa mga gurong Pilipino.**<br>
+I-print ang answer sheet, i-scan gamit ang camera ng phone, at makuha agad ang score, MPS at item analysis.
+
+[![I-download ang APK](https://img.shields.io/badge/I--download-APK-0E7C4A?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
+&nbsp;
+![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Version](https://img.shields.io/badge/version-1.0.0-1F2937?style=for-the-badge)
+![Offline](https://img.shields.io/badge/gumagana-offline-0E7C4A?style=for-the-badge)
+![Free trial](https://img.shields.io/badge/FREE%20TRIAL-24%20oras-F5B400?style=for-the-badge)
+
+<img src="readme/banner.png" alt="TsekMo: results, scanned paper and item analysis" width="100%">
+
+</div>
+
+---
+
+## Bakit TsekMo?
+
+Sa bawat quarter, daan-daang papel ang kailangang i-check, tapos kailangan pa ng **MPS**, **item analysis** at
+**least mastered competencies** para sa report. Ginagawa iyan lahat ng TsekMo sa phone mo:
+
+- 📷 **Hands-free scanning**: itutok lang ang camera sa papel. Kusa itong magche-check at lalabas agad ang score.
+- 🇵🇭 **Pang-DepEd ang report**: MPS, mastery level, least mastered, difficulty (p), discrimination (D),
+  Retain / Revise / Reject, at competencies (MELC).
+- ✏️ **Marunong sa bura**: hindi binibilang ang binurang shade. Ang malabong sagot ay minamarkahang
+  **"Titingnan"**; hindi ito hinuhulaan.
+- 📴 **Offline**: nasa phone mo ang lahat ng data. Walang account, walang ads.
+
+<p align="center">
+  <img src="readme/how-it-works.png" alt="Paano gumagana: gumawa ng exam, i-print ang sheet, i-scan, tingnan ang resulta" width="100%">
+</p>
+
+---
+
+## Mga feature
+
+Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
+
+### 📷 Pag-scan
+- **Hands-free camera scan**: hindi na kailangang pumindot sa bawat papel. Ilapag ang susunod na papel at
+  i-scan ulit.
+- **Scan mula sa photos**: pumili ng hanggang 50 litrato nang sabay-sabay.
+- **Student No. at Set** ay binabasa mula sa sheet, kaya alam agad kung kanino ang papel.
+- Kapag na-scan ulit ang parehong student, papalitan ang luma (may babala kung iba ang sagot).
+- Makikita ang **larawan ng bawat papel**. Puwedeng pindutin ang item para itama kung may maling basa.
+
+### 🔑 Answer key
+- I-tap ang sagot, o **i-scan ang isang sinagutang papel** bilang key.
+- **Multiple correct answers** (hal. "B o C"), **bonus** na item, at **puntos kada item** (puwedeng 2 o 3 puntos
+  ang mahihirap na tanong).
+- **Sets A–D** para sa iba-ibang version ng test.
+- Kapag inayos mo ang key, **kusang magre-regrade** ang lahat ng papel.
+
+### 📊 Item analysis at MPS
+- **MPS** (Mean Percentage Score) at **mastery level** ayon sa DepEd scale.
+- Mean, standard deviation, highest / lowest, ilan ang pumasa.
+- Bawat item: % tama, **difficulty (p)**, **discrimination (D)** gamit ang upper / lower 27%, at
+  **Retain / Revise / Reject**.
+- Bilang ng pumili sa bawat choice (distractor analysis) at listahan ng **least mastered** na items.
+- **Competencies (MELC)**: itali ang mga item sa competency para makita kung alin ang pinakamahina at
+  **sino ang kailangan ng remediation**.
+
+### 🖨️ Answer sheets
+- **Form 20, 50 at 100**, A–D o A–E, sa **Short, A4 o Long** bond paper.
+- **Naka-print na pangalan**: isang sheet bawat student, at naka-shade na ang Student No.
+- Puwedeng i-photocopy. Lapis o ballpen.
+
+### 📄 Reports at export
+- **Report card PDF** ng bawat student: score, competencies at bawat sagot. Puwedeng i-print o ipadala sa magulang.
+- **Test report PDF** para sa school head: summary, MPS, competencies, scores, item analysis at remediation
+  list, may "Prepared by" at "Noted by".
+- **Excel (.xlsx)**: Scores, Answers, Item Analysis, Competencies at Summary.
+
+### 👩‍🏫 Classes at iba pa
+- Classes at student list. **I-paste lang ang listahan** ng pangalan (puwedeng may **LRN**).
+- **PIN lock** para hindi makita ng iba ang scores (may recovery code kung makalimutan).
+- **Backup at restore** ng lahat ng data, kasama ang mga larawan ng papel.
+- **Auto-update**: sasabihan ka ng app kapag may bagong version.
+
+---
+
+## Mga screenshot
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="readme/screen-home.png" width="240" alt="Home"><br><b>Home</b><br><sub>Mga exam, MPS at ilan na ang na-scan</sub></td>
+    <td align="center" width="33%"><img src="readme/screen-exam.png" width="240" alt="Exam"><br><b>Exam</b><br><sub>Buod ng exam at lahat ng gagawin</sub></td>
+    <td align="center" width="33%"><img src="readme/screen-answerkey.png" width="240" alt="Answer key"><br><b>Answer key</b><br><sub>Tap, multi-correct, bonus at puntos</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="readme/screen-results.png" width="240" alt="Results"><br><b>Results</b><br><sub>Scores, pasado o hindi, at sino ang wala pa</sub></td>
+    <td align="center"><img src="readme/screen-paper.png" width="240" alt="Scanned paper"><br><b>Na-scan na papel</b><br><sub>Larawan ng papel, pindutin para itama</sub></td>
+    <td align="center"><img src="readme/screen-analysis.png" width="240" alt="Item analysis"><br><b>Item analysis</b><br><sub>Competencies, least mastered, p at D</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="readme/screen-competencies.png" width="240" alt="Competencies"><br><b>Competencies (MELC)</b><br><sub>Mastery at remediation bawat competency</sub></td>
+    <td align="center"><img src="readme/screen-print.png" width="240" alt="Print answer sheets"><br><b>Print ng answer sheet</b><br><sub>Blangko o may pangalan ng bawat student</sub></td>
+    <td align="center"><img src="readme/screen-lock.png" width="240" alt="PIN lock"><br><b>PIN lock</b><br><sub>Protektado ang scores ng mga student</sub></td>
+  </tr>
+</table>
+
+---
+
+## Mga report na PDF
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="readme/pdf-report-card.png" width="400" alt="Report card PDF"><br><b>Report card ng bawat student</b><br><sub>Score, mastery, competencies at bawat sagot</sub></td>
+    <td align="center" width="50%"><img src="readme/pdf-test-report.png" width="400" alt="Test report PDF"><br><b>Test report para sa school head</b><br><sub>MPS, competencies, scores at item analysis</sub></td>
+  </tr>
+</table>
+
+---
+
+## Ang answer sheet
+
+<table>
+  <tr>
+    <td width="45%"><img src="readme/sheet-form50.png" width="100%" alt="TsekMo Form 50 answer sheet"></td>
+    <td>
+
+Sariling disenyo ng TsekMo ang answer sheet, ginawa para mabasa nang tama kahit sa camera ng phone:
+
+- **4 na kuwadradong marker** sa mga sulok para mahanap ang papel kahit nakatagilid o baligtad.
+- **Marker sa gilid** para maitama kahit nakakurba, natupi o na-photocopy ang papel.
+- **Student No.** (00–99) at **Set** (A–D) na sine-shade ng student.
+- **Form 20** (kalahating papel, 2 bawat page), **Form 50** at **Form 100**.
+- A–D o A–E na choices; Short, A4 o Long bond paper.
+
+I-print mula sa app: **Print sheets**, pumili ng form at papel, tapos **I-print**, ipadala, o i-save bilang PDF.
+
+</td>
+  </tr>
+</table>
+
+---
+
+## Paano mag-install
+
+1. I-download ang **TsekMo APK** sa [**Releases**](../../releases/latest).
+2. Buksan ang na-download na file. Kung may babala, piliin ang **"Allow from this source"** o **"Install anyway"**.
+3. Buksan ang TsekMo at pindutin ang **"Simulan ang 24-oras na FREE TRIAL"** (kailangan ng internet dito).
+4. Gumawa ng class, exam at answer key, i-print ang sheet, at mag-scan na!
+
+**Kailangan:** Android 8.0 o mas bago, at phone na may camera (mas maganda kung may autofocus).
+
+---
+
+## FREE TRIAL at lifetime license
+
+| | FREE TRIAL | Lifetime license |
+|---|:---:|:---:|
+| Lahat ng feature | ✅ | ✅ |
+| Gaano katagal | 24 oras | **Habang-buhay** |
+| Classes | 2 | Walang limit |
+| Exams | 3 | Walang limit |
+| Na-scan na papel | 60 | **Walang limit** |
+| "FREE TRIAL" sa app at sa naka-print na sheet | Mayroon | Wala |
+
+- Isang beses lang ang trial bawat phone.
+- Pagkatapos ng trial, ipapakita ng app kung paano bumili. **Isang bayad lang**, walang buwanan o taunan.
+- Ang license ay para sa **isang phone**. Mananatili ang data mo mula sa trial.
+- May tanong? Mag-message sa **[Student Web Solutions sa Facebook](https://www.facebook.com/studentwebsolutions/)**.
+
+---
+
+## Mga tip sa pag-scan
+
+- I-print sa **100% / "Actual size"**. Huwag "Fit to page".
+- Punuin ang bilog. **Burahin nang malinis** kapag nagpalit ng sagot.
+- Ilapag ang papel sa **patag na mesa**, sa maliwanag na lugar, at iwasan ang anino ng phone.
+- Dapat kita ang **apat na sulok** ng sheet sa camera.
+- Kapag may **"Titingnan"**, buksan ang papel at i-tap ang tamang sagot.
+
+---
+
+## Privacy
+
+- Nasa **phone mo lang** ang mga class, pangalan, scores at larawan ng papel. Hindi ito ina-upload.
+- Ginagamit lang ang internet para sa **license** (Device ID lang ang ipinapadala) at para sa **updates**.
+- Walang account, walang ads, walang tracking.
+- Gamitin ang **Backup** sa Settings para may kopya ka ng data.
+
+---
+
+## FAQ
+
+<details>
+<summary><b>Kailangan ba ng internet?</b></summary>
+<br>
+Sa pagsisimula lang ng trial, sa paglagay ng license, at sa pag-download ng update. Gumagana ang pag-scan,
+results at reports kahit walang internet.
+</details>
+
+<details>
+<summary><b>Puwede bang i-photocopy ang answer sheet?</b></summary>
+<br>
+Oo. Basta malinaw ang kopya at kita ang apat na marker sa sulok. Puwede ring Short, A4 o Long bond.
+</details>
+
+<details>
+<summary><b>Paano kung mali pala ang answer key?</b></summary>
+<br>
+Ayusin lang ang key. Kusang magre-regrade ang lahat ng na-scan na papel; hindi na kailangang mag-scan ulit.
+</details>
+
+<details>
+<summary><b>Paano kung mali ang basa sa isang sagot?</b></summary>
+<br>
+Buksan ang papel sa Results at i-tap ang item para itama. Makikita mo rin ang larawan ng mismong papel.
+</details>
+
+<details>
+<summary><b>Puwede ba sa iPhone?</b></summary>
+<br>
+Android lang muna sa ngayon (Android 8.0 o mas bago).
+</details>
+
+<details>
+<summary><b>Puwede bang gamitin ng ibang teacher ang license ko?</b></summary>
+<br>
+Hindi. Ang license ay para sa isang phone. Bawat teacher ay puwedeng mag-FREE TRIAL muna sa sarili niyang phone.
+</details>
+
+---
+
+<div align="center">
+
+<img src="readme/logo.png" width="56" alt="TsekMo">
+
+**TsekMo** · Created by **Student Web Solutions**<br>
+[Facebook: Student Web Solutions](https://www.facebook.com/studentwebsolutions/)
+
+<sub>© 2026 Student Web Solutions. All rights reserved.</sub>
+
+</div>

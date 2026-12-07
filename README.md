@@ -10,7 +10,7 @@ I-print ang answer sheet, i-scan gamit ang camera ng phone, at makuha agad ang s
 [![I-download ang APK](https://img.shields.io/badge/I--download-APK-0E7C4A?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
 &nbsp;
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.0.0-1F2937?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.1.0-1F2937?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/gumagana-offline-0E7C4A?style=for-the-badge)
 ![Free trial](https://img.shields.io/badge/FREE%20TRIAL-24%20oras-F5B400?style=for-the-badge)
 
@@ -38,6 +38,21 @@ Sa bawat quarter, daan-daang papel ang kailangang i-check, tapos kailangan pa ng
 
 ---
 
+## 🆕 Bago sa version 1.1
+
+- 📄 **Bagong Form 30**: 30 items sa **kalahating papel**, 2 sheet bawat page. Tipid sa papel at ink; gupitin
+  lang sa linya.
+- 🔢 **Eksaktong bilang ng items**: kung 60 items ang exam, **1–60 lang ang lalabas** sa sheet. Puwede ring
+  i-type ang bilang sa Home bago pa gumawa ng exam.
+- 📋 **I-paste ang answer key** mula sa Word, Excel o Messenger (ABCDA…, "1. A", BONUS). Kapag may mali,
+  sinasabi kung aling item.
+- 📊 **Excel / CSV**: kunin ang pangalan at LRN ng mga student mula sa SF1 o class record, pati ang answer key.
+- 🪪 **Student ID** ng school (4–12 digits), bukod sa LRN.
+- ✅ **Tama o Mali** na exam: i-paste ang "TFFT" o Tama / Mali (A = Tama, B = Mali).
+- 🎁 **Bagong FREE TRIAL tuwing may bagong version**: may isa pang 24 oras ang mga tapos na ang trial.
+
+---
+
 ## Mga feature
 
 Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
@@ -52,6 +67,8 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
 
 ### 🔑 Answer key
 - I-tap ang sagot, o **i-scan ang isang sinagutang papel** bilang key.
+- **I-paste ang key** mula sa Word, Excel o Messenger, o buksan ang **Excel / CSV** file. Puwede rin ang
+  **Tama o Mali**.
 - **Multiple correct answers** (hal. "B o C"), **bonus** na item, at **puntos kada item** (puwedeng 2 o 3 puntos
   ang mahihirap na tanong).
 - **Sets A–D** para sa iba-ibang version ng test.
@@ -67,7 +84,9 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
   **sino ang kailangan ng remediation**.
 
 ### 🖨️ Answer sheets
-- **Form 20, 50 at 100**, A–D o A–E, sa **Short, A4 o Long** bond paper.
+- **Form 20 at Form 30** (kalahating papel, 2 bawat page), **Form 50** at **Form 100**, A–D o A–E, sa
+  **Short, A4 o Long** bond paper.
+- **Eksaktong bilang ng items**: kung ilan ang items ng exam, iyon lang ang naka-print (hal. 60 items = 1–60).
 - **Naka-print na pangalan**: isang sheet bawat student, at naka-shade na ang Student No.
 - Puwedeng i-photocopy. Lapis o ballpen.
 
@@ -78,7 +97,8 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
 - **Excel (.xlsx)**: Scores, Answers, Item Analysis, Competencies at Summary.
 
 ### 👩‍🏫 Classes at iba pa
-- Classes at student list. **I-paste lang ang listahan** ng pangalan (puwedeng may **LRN**).
+- Classes at student list. **I-paste ang listahan** ng pangalan o **buksan ang Excel / CSV** file (SF1, class
+  record). Puwedeng may **LRN** o **student ID** ng school.
 - **PIN lock** para hindi makita ng iba ang scores (may recovery code kung makalimutan).
 - **Backup at restore** ng lahat ng data, kasama ang mga larawan ng papel.
 - **Auto-update**: sasabihan ka ng app kapag may bagong version.
@@ -130,10 +150,22 @@ Sariling disenyo ng TsekMo ang answer sheet, ginawa para mabasa nang tama kahit 
 - **4 na kuwadradong marker** sa mga sulok para mahanap ang papel kahit nakatagilid o baligtad.
 - **Marker sa gilid** para maitama kahit nakakurba, natupi o na-photocopy ang papel.
 - **Student No.** (00–99) at **Set** (A–D) na sine-shade ng student.
-- **Form 20** (kalahating papel, 2 bawat page), **Form 50** at **Form 100**.
+- **Form 20** at **Form 30** (kalahating papel, 2 bawat page), **Form 50** at **Form 100**.
 - A–D o A–E na choices; Short, A4 o Long bond paper.
 
 I-print mula sa app: **Print sheets**, pumili ng form at papel, tapos **I-print**, ipadala, o i-save bilang PDF.
+
+</td>
+  </tr>
+  <tr>
+    <td width="45%"><img src="readme/sheet-form30.png" width="100%" alt="TsekMo Form 30 answer sheet, 2 sa isang page"></td>
+    <td>
+
+**Bago sa 1.1: Form 30**
+
+- 30 items sa **kalahating papel**: 2 sheet sa isang page, kaya kalahati lang ng papel at ink ang gamit.
+- Gupitin sa **putol-putol na linya** bago ipamigay. Nababasa rin kahit hindi pa nagugupit.
+- Kusang pinipili ng app kapag 21 hanggang 30 items ang exam.
 
 </td>
   </tr>
@@ -147,6 +179,9 @@ I-print mula sa app: **Print sheets**, pumili ng form at papel, tapos **I-print*
 2. Buksan ang na-download na file. Kung may babala, piliin ang **"Allow from this source"** o **"Install anyway"**.
 3. Buksan ang TsekMo at pindutin ang **"Simulan ang 24-oras na FREE TRIAL"** (kailangan ng internet dito).
 4. Gumawa ng class, exam at answer key, i-print ang sheet, at mag-scan na!
+
+**May TsekMo 1.0 ka na?** I-download lang ang bagong APK at i-install sa ibabaw. Hindi mabubura ang classes,
+exams at scores. Kung naka-trial o lifetime ka, kusa ring aalok ng update ang app (o sa Settings › About).
 
 **Kailangan:** Android 8.0 o mas bago, at phone na may camera (mas maganda kung may autofocus).
 
@@ -163,7 +198,8 @@ I-print mula sa app: **Print sheets**, pumili ng form at papel, tapos **I-print*
 | Na-scan na papel | 60 | **Walang limit** |
 | "FREE TRIAL" sa app at sa naka-print na sheet | Mayroon | Wala |
 
-- Isang beses lang ang trial bawat phone.
+- Isang trial bawat phone. **Tuwing may bagong version** ng TsekMo, may isa pang 24 oras ang mga tapos na
+  ang trial para masubukan ang mga bago.
 - Pagkatapos ng trial, ipapakita ng app kung paano bumili. **Isang bayad lang**, walang buwanan o taunan.
 - Ang license ay para sa **isang phone**. Mananatili ang data mo mula sa trial.
 - May tanong? Mag-message sa **[Student Web Solutions sa Facebook](https://www.facebook.com/studentwebsolutions/)**.
@@ -199,6 +235,13 @@ results at reports kahit walang internet.
 </details>
 
 <details>
+<summary><b>Paano kung 60 items (o ibang bilang) ang exam?</b></summary>
+<br>
+Gumawa ng exam na 60 items. Sa Print, naka-on ang "60 items lang ang nasa sheet", kaya 1–60 lang ang lalabas
+na bubbles. Puwede rin sa Home › Print sheets › "Ilang items ang exam?". Kailangan ang version 1.1.
+</details>
+
+<details>
 <summary><b>Puwede bang i-photocopy ang answer sheet?</b></summary>
 <br>
 Oo. Basta malinaw ang kopya at kita ang apat na marker sa sulok. Puwede ring Short, A4 o Long bond.
@@ -226,6 +269,14 @@ Android lang muna sa ngayon (Android 8.0 o mas bago).
 <summary><b>Puwede bang gamitin ng ibang teacher ang license ko?</b></summary>
 <br>
 Hindi. Ang license ay para sa isang phone. Bawat teacher ay puwedeng mag-FREE TRIAL muna sa sarili niyang phone.
+</details>
+
+<details>
+<summary><b>Paano kung magpalit o masira ang phone ko?</b></summary>
+<br>
+Para sa isang phone lang ang license, kaya kailangang mag-avail ulit para sa bagong phone. Ginawa namin ito para
+hindi maipasa o magamit ng iba ang license, at para manatiling mababa at isang bayad lang ang presyo. Hindi
+mawawala ang data mo: i-Backup sa Settings at i-Restore sa bagong phone. Mainam na mag-Backup paminsan-minsan.
 </details>
 
 ---

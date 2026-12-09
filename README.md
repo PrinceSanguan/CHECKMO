@@ -10,7 +10,7 @@ I-print ang answer sheet, i-scan gamit ang camera ng phone, at makuha agad ang s
 [![I-download ang APK](https://img.shields.io/badge/I--download-APK-0E7C4A?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
 &nbsp;
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.2.0-1F2937?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.3.0-1F2937?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/gumagana-offline-0E7C4A?style=for-the-badge)
 ![Free trial](https://img.shields.io/badge/FREE%20TRIAL-24%20oras-F5B400?style=for-the-badge)
 
@@ -38,7 +38,41 @@ Sa bawat quarter, daan-daang papel ang kailangang i-check, tapos kailangan pa ng
 
 ---
 
-## 🆕 Bago sa version 1.2
+## 🆕 Bago sa version 1.3
+
+- 📒 **Class record na kusang napupuno pagkatapos mag-scan** (DepEd **DO 015, s. 2026**):
+  - Sa bawat exam, piliin ang **Term** at kung saan ito sa grade: **Written/Oral Work**, **Performance Task**,
+    **Summative Test 1**, **Summative Test 2** o **Term Exam**.
+  - Ang score na hindi galing sa scan (performance task, recitation, essay) ay **ita-type na lang**.
+  - Kusang kinukuwenta ang **PS, WS, Initial Grade at Term Grade** ayon sa DepEd weights (hal. 20/50/30;
+    MAPEH, EPP/TLE 20/60/20) at ang **adjusted transmutation table** ng SY 2026–2027 (70 = 75), pati ang
+    **Final Grade**.
+  - Puwede ring walang transmutation (SY 2027–2028) o ang lumang **DO 8, s. 2015** (4 quarters).
+  - May **Excel na class record**: isang sheet bawat term, Final Grade at ang ayos ng grade.
+- ✦ **Custom answer sheet**: ikaw ang pipili ng ayos ng sheet sa paggawa ng exam:
+  - **Choices**: **Tama/Mali** (T at F ang bilog), **A–C**, A–D, A–E o **A–F**;
+  - **Hanggang 150 items** sa isang sheet (A–F: hanggang 120);
+  - **Ilan bawat page**: 1 (buong page), 2 (kalahati) o 4 (¼ page);
+  - **Laki ng bilog**: Maliit, Karaniwan o Malaki (nakasulat ang sukat sa mm);
+  - **Columns**: Auto o ikaw ang pipili.
+
+  Kita agad ang **itsura ng sheet** habang pumipili, at hindi mapipili ang ayos na hindi kasya. Ang custom sheet
+  ng isang exam ay **para lang sa exam na iyon**: kapag ibang exam ang na-scan, sinasabi ng app, hindi nagkakamali
+  ng basa.
+- 🏫 **Pangalan ng school, subject at exam sa taas ng sheet**, sa lahat ng form (Print › "Nasa taas ng sheet").
+  May bagong **Subject** sa exam; lumalabas din sa report card, test report at Excel.
+- 📄 **Bagong Form 40 (2 bawat page)**: 40 items sa **kalahating papel**, 2 sheet sa isang page. **Buong laki ang
+  mga bilog**, kaya madaling i-shade kahit ng mga bata sa elementary. Kusang pinipili kapag 31 hanggang 40 items
+  ang exam.
+- 📥 **Template ng Excel** para sa pag-upload: sa Class, template ng listahan ng students (**pangalan at Student
+  ID o LRN**); sa Answer key, template na may **Item 1 hanggang N** ng exam. Sagutan sa Excel, tapos i-upload sa
+  **Excel / CSV**.
+- 🛠️ Ang bagong exam na 41–50 items ay **Form 50 na buong page** na ang kusang napipili (ang 4 bawat page ay
+  pinipili na lang kung gusto).
+
+<details>
+<summary><b>Bago sa version 1.2</b></summary>
+<br>
 
 - 🧩 **Type ng test**: sa paggawa ng exam, ilagay kung ilang items ang **Multiple Choice**, **True or False** at
   **Matching** (hal. 20 + 10 + 10). Iisang answer sheet pa rin.
@@ -51,6 +85,8 @@ Sa bawat quarter, daan-daang papel ang kailangang i-check, tapos kailangan pa ng
   na "Type of Test") at sa PDF (report card at test report).
 - 📄 **Form 50 (4 bawat page)**: **apat na 1–50 na sheet sa isang papel** (A4, Short o Long bond). Tipid sa
   papel at ink; gupitin lang sa linya.
+
+</details>
 
 <details>
 <summary><b>Bago sa version 1.1</b></summary>
@@ -103,9 +139,19 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
 - **Competencies (MELC)**: itali ang mga item sa competency para makita kung alin ang pinakamahina at
   **sino ang kailangan ng remediation**.
 
+### 📒 Class record (1.3)
+- Ang score ng bawat na-scan na exam ay **kusang pumapasok** sa class record ng class at subject.
+- **Written/Oral Works, Performance Tasks at Examinations** (Summative Test 1 at 2, Term Exam), may sariling
+  score para sa mga hindi naka-scan.
+- **Term Grade at Final Grade** ayon sa DepEd (DO 015, s. 2026; puwede rin ang DO 8, s. 2015), at **Excel** na
+  class record.
+
 ### 🖨️ Answer sheets
-- **Form 20 at Form 30** (kalahating papel, 2 bawat page), **Form 50 (4 bawat page)**, **Form 50** at
+- **Form 20, Form 30 at Form 40** (kalahating papel, 2 bawat page), **Form 50 (4 bawat page)**, **Form 50** at
   **Form 100**, A–D o A–E, sa **Short, A4 o Long** bond paper.
+- **Custom sheet** (1.3): Tama/Mali hanggang A–F, hanggang 150 items, 1, 2 o 4 bawat page, maliit hanggang malaking
+  bilog, columns na gusto mo.
+- **Pangalan ng school, subject at exam** sa taas ng bawat sheet.
 - **Eksaktong bilang ng items**: kung ilan ang items ng exam, iyon lang ang naka-print (hal. 60 items = 1–60).
 - **Naka-print na pangalan**: isang sheet bawat student, at naka-shade na ang Student No.
 - Puwedeng i-photocopy. Lapis o ballpen.
@@ -145,6 +191,11 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
     <td align="center"><img src="readme/screen-print.png" width="240" alt="Print answer sheets"><br><b>Print ng answer sheet</b><br><sub>Blangko o may pangalan ng bawat student</sub></td>
     <td align="center"><img src="readme/screen-lock.png" width="240" alt="PIN lock"><br><b>PIN lock</b><br><sub>Protektado ang scores ng mga student</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="readme/screen-classrecord.png" width="240" alt="Class record"><br><b>Class record</b><br><sub>Kusang pumapasok ang score ng na-scan na exam</sub></td>
+    <td align="center"><img src="readme/screen-grades.png" width="240" alt="Term grades"><br><b>Term Grade</b><br><sub>Initial Grade, transmutation at descriptor</sub></td>
+    <td align="center"><img src="readme/screen-activity.png" width="240" alt="Score ng gawain"><br><b>Score ng gawain</b><br><sub>Performance task at iba pang hindi naka-scan</sub></td>
+  </tr>
 </table>
 
 ---
@@ -172,7 +223,7 @@ Sariling disenyo ng TsekMo ang answer sheet, ginawa para mabasa nang tama kahit 
 - **4 na kuwadradong marker** sa mga sulok para mahanap ang papel kahit nakatagilid o baligtad.
 - **Marker sa gilid** para maitama kahit nakakurba, natupi o na-photocopy ang papel.
 - **Student No.** (00–99) at **Set** (A–D) na sine-shade ng student.
-- **Form 20** at **Form 30** (kalahating papel, 2 bawat page), **Form 50 (4 bawat page)**, **Form 50** at
+- **Form 20**, **Form 30** at **Form 40** (kalahating papel, 2 bawat page), **Form 50 (4 bawat page)**, **Form 50** at
   **Form 100**.
 - A–D o A–E na choices; Short, A4 o Long bond paper.
 
@@ -193,10 +244,36 @@ I-print mula sa app: **Print sheets**, pumili ng form at papel, tapos **I-print*
 </td>
   </tr>
   <tr>
+    <td width="45%"><img src="readme/sheet-custom.png" width="100%" alt="TsekMo custom answer sheet"></td>
+    <td>
+
+**Bago sa 1.3: Custom sheet**
+
+- Sa **New exam / Edit exam**: piliin ang choices (**Tama/Mali**, A–C hanggang **A–F**), hanggang **150 items**,
+  **ilan bawat page** (1, 2 o 4), **laki ng bilog** at **columns**. Kita agad ang itsura.
+- May **pangalan ng school, subject at exam** sa taas.
+- Ang custom sheet ay para lang sa exam nito: kapag ibang exam ang na-scan, sinasabi ng app.
+- Kailangan ang TsekMo 1.3 o mas bago para mabasa ito.
+
+</td>
+  </tr>
+  <tr>
+    <td width="45%"><img src="readme/sheet-form40.png" width="100%" alt="TsekMo Form 40 answer sheet, 2 sa isang page"></td>
+    <td>
+
+**Bago sa 1.3: Form 40 (2 bawat page)**
+
+- 40 items sa **kalahating papel**: 2 sheet sa isang page, 4 na column (1–10, 11–20, 21–30, 31–40).
+- **Buong laki ang bilog** (kasinlaki ng Form 50 na buong page), kaya bagay sa elementary.
+- Kusang pinipili ng app kapag 31 hanggang 40 items ang exam. Kailangan ang TsekMo 1.3 o mas bago para mabasa ito.
+
+</td>
+  </tr>
+  <tr>
     <td width="45%"><img src="readme/sheet-form50q.png" width="100%" alt="TsekMo Form 50, 4 na sheet sa isang page"></td>
     <td>
 
-**Bago sa 1.2: Form 50 (4 bawat page)**
+**Form 50 (4 bawat page)**
 
 - **Apat na 1–50 na sheet sa isang papel**: isang kapat lang ng papel at ink ang gamit ng bawat student.
 - Gupitin sa **putol-putol na linya**, tapos i-scan ang bawat sheet. **Ilapit nang kaunti ang camera** dahil
@@ -292,8 +369,9 @@ May score at MPS bawat Test sa Results, Excel at PDF. Kailangan ang version 1.2.
 <details>
 <summary><b>Paano makatipid sa papel?</b></summary>
 <br>
-Gamitin ang <b>Form 50 (4 bawat page)</b>: apat na sheet sa isang papel, hanggang 50 items. Para sa 30 items pababa,
-puwede rin ang Form 20 o Form 30 (2 bawat page). Kailangan ang version 1.2 para sa Form 50 (4 bawat page).
+Gamitin ang <b>Form 50 (4 bawat page)</b>: apat na sheet sa isang papel, hanggang 50 items. Para sa 40 items pababa,
+puwede rin ang Form 20, Form 30 o Form 40 (2 bawat page, buong laki ang bilog). Kailangan ang version 1.2 para sa
+Form 50 (4 bawat page) at 1.3 para sa Form 40.
 </details>
 
 <details>

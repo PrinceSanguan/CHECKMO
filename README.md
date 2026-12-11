@@ -10,7 +10,7 @@ I-print ang answer sheet, i-scan gamit ang camera ng phone, at makuha agad ang s
 [![I-download ang APK](https://img.shields.io/badge/I--download-APK-0E7C4A?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
 &nbsp;
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.3.0-1F2937?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.4.0-1F2937?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/gumagana-offline-0E7C4A?style=for-the-badge)
 ![Free trial](https://img.shields.io/badge/FREE%20TRIAL-24%20oras-F5B400?style=for-the-badge)
 
@@ -38,7 +38,29 @@ Sa bawat quarter, daan-daang papel ang kailangang i-check, tapos kailangan pa ng
 
 ---
 
-## 🆕 Bago sa version 1.3
+## 🆕 Bago sa version 1.4
+
+- 📗 **DepEd e-class record (Excel)**: sa Class record, pindutin ang Excel at piliin ang **"DepEd e-class record"**.
+  - Kapareho ng ayos ng **opisyal na e-Class Record ng DepEd** (DO 015, s. 2026): Region, Division, School ID,
+    School name, Grade level, Section, Subject at Teacher sa taas.
+  - **WW 1–10, PT 1–10, ST 1, ST 2, TE**, may TOTAL, PS at WS, **Initial Grade** at **Term Grade**, at ang
+    Highest Possible Score.
+  - Hiwalay ang **MALE** at **FEMALE**. Isang sheet bawat term, at **Final Grades** (Descriptor, Passed/Failed).
+  - Kapareho ng nasa app ang **bawat numero**. Puwede rin ang lumang **DO 8, s. 2015** (4 quarters).
+- 👦👧 **Lalaki / Babae** ng bawat student: sa Add/Edit student, o **"Lagyan ng Lalaki / Babae"** para sa buong class
+  (may **"Simula ng babae"** para sa listahang nauuna ang lalaki, tulad ng SF1). Sa paste at Excel, kusang nababasa
+  ang **MALE / FEMALE** (o LALAKI / BABAE) at ang column na **SEX (M/F)**.
+- 📑 **Kopyahin sa ibang section**: gawin ang exam o quiz nang isang beses, tapos kopyahin sa ibang class. Kasama ang
+  answer key, puntos, type of test, competencies, ayos sa class record at test papers. **Parehong naka-print na
+  answer sheet** ang gagamitin.
+- 🗂️ **Test papers**: itabi sa bawat exam ang questionnaire o ibang file: **kunan ng litrato** o pumili ng **PDF,
+  Word, Excel, PowerPoint** o larawan. Buksan, ipadala o i-save sa Downloads kahit kailan. **Kasama sa Backup.**
+- 🛠️ Ang linyang "MALE", "FEMALE" o "TOTAL MALE" sa pinaste na listahan ay hindi na nagiging student. Ang
+  Examinations ay kinukuwenta na tulad ng opisyal na e-Class Record, kaya kapareho hanggang sentimo.
+
+<details>
+<summary><b>Bago sa version 1.3</b></summary>
+<br>
 
 - 📒 **Class record na kusang napupuno pagkatapos mag-scan** (DepEd **DO 015, s. 2026**):
   - Sa bawat exam, piliin ang **Term** at kung saan ito sa grade: **Written/Oral Work**, **Performance Task**,
@@ -69,6 +91,8 @@ Sa bawat quarter, daan-daang papel ang kailangang i-check, tapos kailangan pa ng
   **Excel / CSV**.
 - 🛠️ Ang bagong exam na 41–50 items ay **Form 50 na buong page** na ang kusang napipili (ang 4 bawat page ay
   pinipili na lang kung gusto).
+
+</details>
 
 <details>
 <summary><b>Bago sa version 1.2</b></summary>
@@ -139,12 +163,13 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
 - **Competencies (MELC)**: itali ang mga item sa competency para makita kung alin ang pinakamahina at
   **sino ang kailangan ng remediation**.
 
-### 📒 Class record (1.3)
+### 📒 Class record
 - Ang score ng bawat na-scan na exam ay **kusang pumapasok** sa class record ng class at subject.
 - **Written/Oral Works, Performance Tasks at Examinations** (Summative Test 1 at 2, Term Exam), may sariling
   score para sa mga hindi naka-scan.
-- **Term Grade at Final Grade** ayon sa DepEd (DO 015, s. 2026; puwede rin ang DO 8, s. 2015), at **Excel** na
-  class record.
+- **Term Grade at Final Grade** ayon sa DepEd (DO 015, s. 2026; puwede rin ang DO 8, s. 2015).
+- **DepEd e-class record (Excel)** (1.4): ayos ng opisyal na ECR, MALE at FEMALE, Final Grades. Mayroon ding
+  TsekMo class record na Excel.
 
 ### 🖨️ Answer sheets
 - **Form 20, Form 30 at Form 40** (kalahating papel, 2 bawat page), **Form 50 (4 bawat page)**, **Form 50** at
@@ -166,9 +191,11 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
 
 ### 👩‍🏫 Classes at iba pa
 - Classes at student list. **I-paste ang listahan** ng pangalan o **buksan ang Excel / CSV** file (SF1, class
-  record). Puwedeng may **LRN** o **student ID** ng school.
+  record). Puwedeng may **LRN** o **student ID** ng school, at **Lalaki / Babae**.
+- **Kopyahin ang exam sa ibang section**, kasama ang answer key at test papers.
+- **Test papers** sa bawat exam: litrato, PDF, Word, Excel o PowerPoint.
 - **PIN lock** para hindi makita ng iba ang scores (may recovery code kung makalimutan).
-- **Backup at restore** ng lahat ng data, kasama ang mga larawan ng papel.
+- **Backup at restore** ng lahat ng data, kasama ang mga larawan ng papel at test papers.
 - **Auto-update**: sasabihan ka ng app kapag may bagong version.
 
 ---
@@ -196,6 +223,11 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
     <td align="center"><img src="readme/screen-grades.png" width="240" alt="Term grades"><br><b>Term Grade</b><br><sub>Initial Grade, transmutation at descriptor</sub></td>
     <td align="center"><img src="readme/screen-activity.png" width="240" alt="Score ng gawain"><br><b>Score ng gawain</b><br><sub>Performance task at iba pang hindi naka-scan</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="readme/screen-students.png" width="240" alt="Lalaki / Babae"><br><b>Lalaki / Babae</b><br><sub>Galing sa SF1, may LRN</sub></td>
+    <td align="center"><img src="readme/screen-copy.png" width="240" alt="Kopyahin sa ibang section"><br><b>Kopyahin sa ibang section</b><br><sub>Isang exam, lahat ng section</sub></td>
+    <td align="center"><img src="readme/screen-testpapers.png" width="240" alt="Test papers"><br><b>Test papers</b><br><sub>Questionnaire, PDF, Word o litrato</sub></td>
+  </tr>
 </table>
 
 ---
@@ -208,6 +240,21 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
     <td align="center" width="50%"><img src="readme/pdf-test-report.png" width="400" alt="Test report PDF"><br><b>Test report para sa school head</b><br><sub>MPS, competencies, scores at item analysis</sub></td>
   </tr>
 </table>
+
+---
+
+## DepEd e-class record (Excel)
+
+Isang sheet bawat term, ayos ng opisyal na e-Class Record ng DepEd, at kusang napupuno mula sa mga na-scan na
+exam at sa mga score na ita-type mo.
+
+<p align="center">
+  <img src="readme/xlsx-ecr.png" alt="DepEd e-class record: First Term, MALE at FEMALE, WW, PT, ST 1, ST 2, TE, Initial at Term Grade" width="100%">
+</p>
+<p align="center">
+  <img src="readme/xlsx-ecr-final.png" alt="DepEd e-class record: Final Grades, Descriptor at Remark" width="70%">
+</p>
+<p align="center"><sub>Halimbawa lang ang mga pangalan.</sub></p>
 
 ---
 
@@ -297,7 +344,7 @@ I-print mula sa app: **Print sheets**, pumili ng form at papel, tapos **I-print*
 
 **May TsekMo ka na?** I-download lang ang bagong APK at i-install sa ibabaw. Hindi mabubura ang classes,
 exams at scores. Kung naka-trial o lifetime ka, kusa ring aalok ng update ang app (o sa Settings › About).
-Paalala: ang backup na ginawa sa 1.2 ay mare-restore lang sa 1.2 o mas bago.
+Paalala: ang backup na ginawa sa 1.4 ay mare-restore lang sa 1.4 o mas bago.
 
 **Kailangan:** Android 8.0 o mas bago, at phone na may camera (mas maganda kung may autofocus).
 
@@ -372,6 +419,22 @@ May score at MPS bawat Test sa Results, Excel at PDF. Kailangan ang version 1.2.
 Gamitin ang <b>Form 50 (4 bawat page)</b>: apat na sheet sa isang papel, hanggang 50 items. Para sa 40 items pababa,
 puwede rin ang Form 20, Form 30 o Form 40 (2 bawat page, buong laki ang bilog). Kailangan ang version 1.2 para sa
 Form 50 (4 bawat page) at 1.3 para sa Form 40.
+</details>
+
+<details>
+<summary><b>Kapareho ba ng DepEd e-class record ang Excel?</b></summary>
+<br>
+Oo. Sa Class record › Excel › "DepEd e-class record", sinusunod ang ayos at kuwenta ng opisyal na e-Class Record
+ng DepEd (DO 015, s. 2026; adjusted transmutation, 70 = 75). Lagyan muna ng Lalaki / Babae ang mga student para
+mahati sa MALE at FEMALE. Hindi kailangang kumpleto ang lahat ng gawain: "pansamantala" ang grade hangga't kulang
+pa. Kailangan ang version 1.4.
+</details>
+
+<details>
+<summary><b>Paano kung pareho ang exam sa ilang section?</b></summary>
+<br>
+Gawin ang exam at answer key sa isang class, tapos pindutin ang "Kopyahin sa ibang section" sa Exam. Iisang
+naka-print na answer sheet ang gagamitin ng lahat ng section. Kailangan ang version 1.4.
 </details>
 
 <details>

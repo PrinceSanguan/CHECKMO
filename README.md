@@ -10,7 +10,7 @@ I-print ang answer sheet, i-scan gamit ang camera ng phone, at makuha agad ang s
 [![I-download ang APK](https://img.shields.io/badge/I--download-APK-0E7C4A?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
 &nbsp;
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.4.0-1F2937?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.5.0-1F2937?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/gumagana-offline-0E7C4A?style=for-the-badge)
 ![Free trial](https://img.shields.io/badge/FREE%20TRIAL-24%20oras-F5B400?style=for-the-badge)
 
@@ -38,7 +38,35 @@ Sa bawat quarter, daan-daang papel ang kailangang i-check, tapos kailangan pa ng
 
 ---
 
-## 🆕 Bago sa version 1.4
+## 🆕 Bago sa version 1.5
+
+- 🔎 **Hanapin ang student**: sa Home, **"Hanapin"**. Hinahanap sa lahat ng class: bahagi ng pangalan (kahit baligtad
+  o walang tuldik), **LRN / ID** o No. Bubukas ang **screen ng student**: attendance, score sa bawat exam at mga gawain
+  sa class record. May search din sa Class, Results at Attendance.
+- 📄 **Listahan mula sa PDF o litrato**: sa Class, **"PDF o litrato ng listahan"**.
+  - Puwede ang **SF1 na PDF mula sa LIS**, listahang "Save as PDF", scan, o **litrato** ng naka-print na listahan.
+  - Nakukuha ang **pangalan, LRN at Lalaki / Babae**, kahit ilang page o dalawang listahan na magkatabi.
+  - **Offline** ang pagbasa ng litrato: walang internet at walang ipinapadala kahit saan.
+  - Lalabas muna ang listahan para ma-check bago idagdag, at sinasabi kung **aling linya ang hindi sigurado** ang basa.
+- 🗓️ **Attendance + DepEd SF2**: sa Class, **"Attendance · SF2 · QR ID"**.
+  - **Present, absent, late at cutting classes** bawat araw ("Lahat present", tap para palitan).
+  - Babala kapag **5 araw na sunod-sunod na absent** (para sa home visit).
+  - **SF2 Excel** (Daily Attendance Report of Learners), kapareho ng ayos ng opisyal na form: x = absent, kalahating
+    kulay = late o cutting, MALE / FEMALE / Combined total per day, **Summary for the Month** (ADA, % Attendance,
+    % Enrolment, drop out, transferred in/out) at pirma ng Teacher at School Head.
+  - May sheet din ng attendance bawat buwan ng buong school year, para sa **SF9 / SF10**.
+  - **Katayuan ng student**: late enrollee, transferred in/out, dropped out (may dahilan ayon sa SF2 legend).
+- 🪪 **QR ID cards**: i-print ang ID ng bawat student (8 bawat page), tapos **i-scan ang QR** tuwing umaga. Present na
+  may oras, o **late** kapag lampas sa oras na itinakda mo. **Walang pangalan o LRN** sa loob ng QR.
+- 📝 **Rubric** para sa performance task at output:
+  - Handang rubric (**Oral presentation, Essay / Sanaysay, Project / Output, Role play, Poster / Infographic**) o
+    sariling gawa, may weight at descriptor bawat level.
+  - I-tap ang level ng bawat criterion; ang kabuuan ay **diretso sa Class record** at DepEd e-class record.
+  - **I-print ang rubric** para maibigay sa students bago ang performance task.
+
+<details>
+<summary><b>Bago sa version 1.4</b></summary>
+<br>
 
 - 📗 **DepEd e-class record (Excel)**: sa Class record, pindutin ang Excel at piliin ang **"DepEd e-class record"**.
   - Kapareho ng ayos ng **opisyal na e-Class Record ng DepEd** (DO 015, s. 2026): Region, Division, School ID,
@@ -57,6 +85,8 @@ Sa bawat quarter, daan-daang papel ang kailangang i-check, tapos kailangan pa ng
   Word, Excel, PowerPoint** o larawan. Buksan, ipadala o i-save sa Downloads kahit kailan. **Kasama sa Backup.**
 - 🛠️ Ang linyang "MALE", "FEMALE" o "TOTAL MALE" sa pinaste na listahan ay hindi na nagiging student. Ang
   Examinations ay kinukuwenta na tulad ng opisyal na e-Class Record, kaya kapareho hanggang sentimo.
+
+</details>
 
 <details>
 <summary><b>Bago sa version 1.3</b></summary>
@@ -170,6 +200,12 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
 - **Term Grade at Final Grade** ayon sa DepEd (DO 015, s. 2026; puwede rin ang DO 8, s. 2015).
 - **DepEd e-class record (Excel)** (1.4): ayos ng opisyal na ECR, MALE at FEMALE, Final Grades. Mayroon ding
   TsekMo class record na Excel.
+- **Rubric** (1.5) para sa performance task at output: ang kabuuan ang score, diretso sa class record.
+
+### 🗓️ Attendance (1.5)
+- Present, absent, late at cutting classes bawat araw, o **i-scan ang QR ID** ng bawat student.
+- **SF2 Excel** na kapareho ng opisyal na form, may Summary for the Month at attendance ng buong school year.
+- Babala sa **5 araw na sunod-sunod na absent**.
 
 ### 🖨️ Answer sheets
 - **Form 20, Form 30 at Form 40** (kalahating papel, 2 bawat page), **Form 50 (4 bawat page)**, **Form 50** at
@@ -190,8 +226,9 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
   ang sheet na "Type of Test").
 
 ### 👩‍🏫 Classes at iba pa
-- Classes at student list. **I-paste ang listahan** ng pangalan o **buksan ang Excel / CSV** file (SF1, class
-  record). Puwedeng may **LRN** o **student ID** ng school, at **Lalaki / Babae**.
+- Classes at student list. **I-paste ang listahan** ng pangalan, **buksan ang Excel / CSV** file (SF1, class
+  record), o kunin sa **PDF o litrato** ng listahan. Puwedeng may **LRN** o **student ID** ng school, at **Lalaki / Babae**.
+- **Hanapin** ang student sa lahat ng class; may screen ng bawat student (attendance, scores, gawain).
 - **Kopyahin ang exam sa ibang section**, kasama ang answer key at test papers.
 - **Test papers** sa bawat exam: litrato, PDF, Word, Excel o PowerPoint.
 - **PIN lock** para hindi makita ng iba ang scores (may recovery code kung makalimutan).
@@ -228,6 +265,16 @@ Kasama ang lahat ng ito sa app. Magagamit mo rin lahat habang FREE TRIAL.
     <td align="center"><img src="readme/screen-copy.png" width="240" alt="Kopyahin sa ibang section"><br><b>Kopyahin sa ibang section</b><br><sub>Isang exam, lahat ng section</sub></td>
     <td align="center"><img src="readme/screen-testpapers.png" width="240" alt="Test papers"><br><b>Test papers</b><br><sub>Questionnaire, PDF, Word o litrato</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="readme/screen-import.png" width="240" alt="Listahan mula sa PDF"><br><b>Listahan mula sa PDF</b><br><sub>SF1: pangalan, LRN at Lalaki / Babae</sub></td>
+    <td align="center"><img src="readme/screen-attendance.png" width="240" alt="Attendance"><br><b>Attendance</b><br><sub>Present, absent, late, o i-scan ang QR ID</sub></td>
+    <td align="center"><img src="readme/screen-sf2.png" width="240" alt="SF2"><br><b>Buwan · SF2</b><br><sub>Summary for the Month at SF2 Excel</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="readme/screen-rubric.png" width="240" alt="Rubric"><br><b>Rubric</b><br><sub>I-tap ang level ng bawat criterion</sub></td>
+    <td align="center"><img src="readme/screen-rubric-record.png" width="240" alt="Rubric sa class record"><br><b>Diretso sa class record</b><br><sub>Ang kabuuan ng rubric ang score</sub></td>
+    <td align="center"><img src="readme/screen-student.png" width="240" alt="Student"><br><b>Hanapin ang student</b><br><sub>Attendance, scores at gawain</sub></td>
+  </tr>
 </table>
 
 ---
@@ -254,6 +301,18 @@ exam at sa mga score na ita-type mo.
 <p align="center">
   <img src="readme/xlsx-ecr-final.png" alt="DepEd e-class record: Final Grades, Descriptor at Remark" width="70%">
 </p>
+<p align="center"><sub>Halimbawa lang ang mga pangalan.</sub></p>
+
+---
+
+## QR ID at rubric (PDF)
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="readme/pdf-qr-id.png" width="400" alt="QR ID cards"><br><b>QR ID ng bawat student</b><br><sub>8 bawat page, i-scan tuwing umaga para sa attendance</sub></td>
+    <td align="center" width="50%"><img src="readme/pdf-rubric.png" width="400" alt="Rubric PDF"><br><b>Rubric na ibibigay sa students</b><br><sub>Criteria, level, weight at descriptor</sub></td>
+  </tr>
+</table>
 <p align="center"><sub>Halimbawa lang ang mga pangalan.</sub></p>
 
 ---
@@ -344,7 +403,7 @@ I-print mula sa app: **Print sheets**, pumili ng form at papel, tapos **I-print*
 
 **May TsekMo ka na?** I-download lang ang bagong APK at i-install sa ibabaw. Hindi mabubura ang classes,
 exams at scores. Kung naka-trial o lifetime ka, kusa ring aalok ng update ang app (o sa Settings › About).
-Paalala: ang backup na ginawa sa 1.4 ay mare-restore lang sa 1.4 o mas bago.
+Paalala: ang backup na ginawa sa 1.5 ay mare-restore lang sa 1.5 o mas bago.
 
 **Kailangan:** Android 8.0 o mas bago, at phone na may camera (mas maganda kung may autofocus).
 
@@ -384,6 +443,7 @@ Paalala: ang backup na ginawa sa 1.4 ay mare-restore lang sa 1.4 o mas bago.
 
 - Nasa **phone mo lang** ang mga class, pangalan, scores at larawan ng papel. Hindi ito ina-upload.
 - Ginagamit lang ang internet para sa **license** (Device ID lang ang ipinapadala) at para sa **updates**.
+- Ang pagbasa ng **PDF at litrato ng listahan** ay sa phone mismo ginagawa (offline). Ang **QR ID** ay walang pangalan o LRN.
 - Walang account, walang ads, walang tracking.
 - Gamitin ang **Backup** sa Settings para may kopya ka ng data.
 
@@ -435,6 +495,23 @@ pa. Kailangan ang version 1.4.
 <br>
 Gawin ang exam at answer key sa isang class, tapos pindutin ang "Kopyahin sa ibang section" sa Exam. Iisang
 naka-print na answer sheet ang gagamitin ng lahat ng section. Kailangan ang version 1.4.
+</details>
+
+<details>
+<summary><b>Puwede bang kunin ang listahan ng students sa SF1 na PDF?</b></summary>
+<br>
+Oo. Sa Class, pindutin ang "PDF o litrato ng listahan" at piliin ang PDF (hal. SF1 mula sa LIS). Puwede rin ang scan o
+litrato ng naka-print na listahan: kunan nang diretso, maliwanag at buo. Basahin muna ang lalabas na listahan bago
+idagdag, lalo na kung galing sa litrato. Kailangan ang version 1.5.
+</details>
+
+<details>
+<summary><b>Paano gamitin ang QR ID sa attendance?</b></summary>
+<br>
+Sa Class › "Attendance · SF2 · QR ID", i-print ang QR ID cards (icon sa taas), gupitin at ipamigay. Tuwing umaga,
+pindutin ang "I-scan ang QR ID" at ipa-scan ang ID ng bawat student. Present ang na-scan (o late kapag lampas sa oras na
+itinakda mo sa orasan), absent ang hindi. Puwede ring i-tap na lang ang bawat student kahit walang QR. Kailangan ang
+version 1.5.
 </details>
 
 <details>
